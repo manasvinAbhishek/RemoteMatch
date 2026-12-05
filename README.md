@@ -1,4 +1,4 @@
-# RemoteMatch — v0.2 first look
+# RemoteMatch — v0.3 resume file selection
 
 An accessible, responsive **frontend prototype** for a career-intelligence platform focused on worldwide remote jobs open to candidates in India.
 
@@ -8,10 +8,14 @@ Open `index.html` in a browser or enable GitHub Pages (Settings → Pages → De
 ## Included in this demo
 - Overview dashboard
 - Sample job matches (explicitly illustrative, **not live verified**)
+- Local PDF/DOCX file selection with size and header checks
 - Resume/job-description keyword coverage (not AI generation)
 - Editable skill self-ratings and one foundation quiz
 - 10/100/1000 monthly-credit **simulator** and bonus-credit simulator
 - Mobile-responsive design
+
+## Resume Studio
+Open Resume Studio, choose a PDF or DOCX up to 10 MB, and select **Check resume file**. The browser checks the file header and displays the result. A DOCX header check detects a ZIP container. For keyword comparison, paste the resume and job description into the text fields. The file stays on your device.
 
 ## Not implemented yet
 Live job collection, candidate accounts, PDF/DOCX parsing, AI resume generation, verified assessments, secure credit ledger, application tracking, subscriptions, and production data privacy controls.
